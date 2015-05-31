@@ -1,4 +1,4 @@
-### 一 下载安装InfluxDb并启动
+### 一： 下载安装InfluxDb并启动
 ##### 1.1，在ubuntu上安装InfluxDb
 ```
   $ wget https://s3.amazonaws.com/influxdb/influxdb_latest_amd64.deb
@@ -18,7 +18,7 @@ InfluxDB 的 Web 管理界面端口是 8083，HTTP API 监听端口是 8086，�
 
 更多InfluxDB的相关信息：https://github.com/influxdb/influxdb/ 、http://influxdb.com/
 
-### 二 在.Net应用程序中使用Metric4Net
+### 二： 在.Net应用程序中使用Metric4Net
 ##### 2.1 在Global.cs 文件中编码，如：
 ```
 void Application_Start(object sender, EventArgs e)
@@ -30,7 +30,7 @@ void Application_Start(object sender, EventArgs e)
 ```
    Metric.Point("this_is_metric_name", 100);
 ```
-### 三 在dashbord 中展示数据
+### 三： 在dashbord 中展示数据
 ##### 3.1 在ubuntu上安装grafana
 ```
 $ wget https://grafanarel.s3.amazonaws.com/builds/grafana_2.0.2_amd64.deb
