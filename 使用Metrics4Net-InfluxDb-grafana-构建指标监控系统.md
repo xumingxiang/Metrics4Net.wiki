@@ -26,7 +26,7 @@ void Application_Start(object sender, EventArgs e)
    Metric.Config.WithReporting(report => report.WithInfluxDb("192.168.49.129", 8086, "root", "root", "metrics", TimeSpan.FromSeconds(1)));
  }
 ```
-##### 2.2 在需要大点的地方编码，如：
+##### 2.2 在需要打点的地方编码，如：
 ```
    Metric.Point("this_is_metric_name", 100);
 ```
