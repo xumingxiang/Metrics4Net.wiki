@@ -23,7 +23,7 @@ InfluxDB 的 Web 管理界面端口是 8083，HTTP API 监听端口是 8086，�
 ```
 void Application_Start(object sender, EventArgs e)
  {
-   Metric.Config.WithReporting(report => report .WithInfluxDb("192.168.49.129", 8086, "root", "root", "metrics", TimeSpan.FromSeconds(1)));
+   Metric.Config.WithReporting(report => report.WithInfluxDb("192.168.49.129", 8086, "root", "root", "metrics", TimeSpan.FromSeconds(1)));
  }
 ```
 ##### 2.2 在需要大点的地方编码，如：
